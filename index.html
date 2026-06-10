@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean, responsive calculator built with HTML, CSS, and JavaScript." />
+  <title>Calculator | CodSoft Task 3</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <main class="stage">
+    <div class="calculator" role="application" aria-label="Calculator">
+      <div class="calc-head">
+        <h1>Calculator</h1>
+        <p>HTML &middot; CSS &middot; JavaScript</p>
+      </div>
+
+      <!-- Display -->
+      <div class="display">
+        <div class="history" id="history">&nbsp;</div>
+        <div class="current" id="current">0</div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="keys">
+        <button class="key fn" data-action="clear">AC</button>
+        <button class="key fn" data-action="delete">DEL</button>
+        <button class="key fn" data-action="percent">%</button>
+        <button class="key op" data-action="operator" data-op="/">&divide;</button>
+
+        <button class="key num" data-num="7">7</button>
+        <button class="key num" data-num="8">8</button>
+        <button class="key num" data-num="9">9</button>
+        <button class="key op" data-action="operator" data-op="*">&times;</button>
+
+        <button class="key num" data-num="4">4</button>
+        <button class="key num" data-num="5">5</button>
+        <button class="key num" data-num="6">6</button>
+        <button class="key op" data-action="operator" data-op="-">&minus;</button>
+
+        <button class="key num" data-num="1">1</button>
+        <button class="key num" data-num="2">2</button>
+        <button class="key num" data-num="3">3</button>
+        <button class="key op" data-action="operator" data-op="+">+</button>
+
+        <button class="key num zero" data-num="0">0</button>
+        <button class="key num" data-action="decimal">.</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+    </div>
+
+    <p class="credit">Built for CodSoft Web Development Internship &middot; Task 3</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
